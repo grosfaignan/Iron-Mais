@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024">
+  <g id="panel-1">
+    <text id="bubble-1" x="82" y="166" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="11" text-anchor="middle" fill="#111111">
+      <tspan x="82" y="156.9">Avec Lactopoubelle,</tspan>
+      <tspan x="82" y="169.5">on va fabriquer</tspan>
+      <tspan x="82" y="182.2">du Viagra !</tspan>
+    </text>
+  </g>
+  <g id="panel-2">
+    <text id="bubble-2" x="523" y="166" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="18" text-anchor="middle" fill="#111111">
+      <tspan x="523" y="151.1">Vous avez besoin</tspan>
+      <tspan x="523" y="171.8">de conseillers</tspan>
+      <tspan x="523" y="192.5">en image !</tspan>
+    </text>
+    <text id="bubble-3" x="701" y="148" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#111111">
+      <tspan x="701" y="143.2">Pour quoi</tspan>
+      <tspan x="701" y="165.0">faire ?</tspan>
+    </text>
+  </g>
+  <g id="panel-3">
+    <text id="bubble-4" x="881" y="151" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="19" text-anchor="middle" fill="#111111">
+      <tspan x="881" y="135.2">Non merci !</tspan>
+      <tspan x="881" y="157.1">Je travaille</tspan>
+      <tspan x="881" y="178.9">tout seul.</tspan>
+    </text>
+    <text id="bubble-5" x="1044" y="146" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="16" text-anchor="middle" fill="#111111">
+      <tspan x="1044" y="132.7">Même pas</tspan>
+      <tspan x="1044" y="151.1">une fenêtre</tspan>
+      <tspan x="1044" y="169.5">dans mon labo !</tspan>
+    </text>
+  </g>
+  <g id="panel-4">
+    <text id="bubble-6" x="1329" y="151" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="13" text-anchor="middle" fill="#111111">
+      <tspan x="1329" y="140.2">On ferme leur bibliothèque.</tspan>
+      <tspan x="1329" y="155.2">Ils nous aideront</tspan>
+      <tspan x="1329" y="170.1">pour sauver leurs partiels !</tspan>
+    </text>
+  </g>
+  <g id="panel-5">
+    <text id="bubble-7" x="183" y="613" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#111111">
+      <tspan x="183" y="601.4">Voilà le réactif magique.</tspan>
+      <tspan x="183" y="617.5">Fabriquez-nous</tspan>
+      <tspan x="183" y="633.6">des comprimés bleus !</tspan>
+    </text>
+  </g>
+  <g id="panel-7">
+    <text id="bubble-8" x="792" y="615" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="14" text-anchor="middle" fill="#111111">
+      <tspan x="792" y="603.4">Alors ?</tspan>
+      <tspan x="792" y="619.5">Où en sont</tspan>
+      <tspan x="792" y="635.6">les recherches ?</tspan>
+    </text>
+    <text id="bubble-9" x="955" y="616" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="17" text-anchor="middle" fill="#111111">
+      <tspan x="955" y="611.7">Votre copain</tspan>
+      <tspan x="955" y="631.2">a tout bu !</tspan>
+    </text>
+  </g>
+  <g id="panel-8">
+    <text id="bubble-10" x="1201" y="612" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="15" text-anchor="middle" fill="#111111">
+      <tspan x="1201" y="608.2">PORCHERISATION</tspan>
+      <tspan x="1201" y="625.4">TOTALE !</tspan>
+    </text>
+  </g>
+</svg>
