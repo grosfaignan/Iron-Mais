@@ -4,6 +4,39 @@ Série originale de bande dessinée satirique française. Ce dépôt archive les
 
 ## Samples
 
+Les premières aventures d''Iron Maïs et Mi-K. Cliquez sur une planche pour l''ouvrir en grand.
+
+### Mi-K, le centre de gravité et la rencontre légendaire
+
+<a href="assets/planches/origines/01-mi-k-comme-iron-mais-en-plus-petit.png"><img src="assets/planches/origines/01-mi-k-comme-iron-mais-en-plus-petit.png" width="32%" alt="Mi-K, le centre de gravité et la rencontre légendaire, planche 1"></a>
+<a href="assets/planches/origines/02-le-centre-de-gravite.png"><img src="assets/planches/origines/02-le-centre-de-gravite.png" width="32%" alt="Mi-K, le centre de gravité et la rencontre légendaire, planche 2"></a>
+<a href="assets/planches/origines/03-la-rencontre-legendaire.png"><img src="assets/planches/origines/03-la-rencontre-legendaire.png" width="32%" alt="Mi-K, le centre de gravité et la rencontre légendaire, planche 3"></a>
+
+### Les origines d'Iron Maïs
+
+<a href="assets/planches/origines/04-origines-iron-mais-1-gardien-de-01-actu.png"><img src="assets/planches/origines/04-origines-iron-mais-1-gardien-de-01-actu.png" width="48%" alt="Les origines d'Iron Maïs, planche 1"></a>
+<a href="assets/planches/origines/05-origines-iron-mais-2-accident-du-mais-transgenique.png"><img src="assets/planches/origines/05-origines-iron-mais-2-accident-du-mais-transgenique.png" width="48%" alt="Les origines d'Iron Maïs, planche 2"></a>
+
+### Les origines de Mi-K
+
+<a href="assets/planches/origines/06-origines-mi-k-1-martyr-du-monde-du-travail.png"><img src="assets/planches/origines/06-origines-mi-k-1-martyr-du-monde-du-travail.png" width="48%" alt="Les origines de Mi-K, planche 1"></a>
+<a href="assets/planches/origines/07-origines-mi-k-2-contamination-du-slip.png"><img src="assets/planches/origines/07-origines-mi-k-2-contamination-du-slip.png" width="48%" alt="Les origines de Mi-K, planche 2"></a>
+
+### Le mystère du K
+
+<a href="assets/planches/origines/08-le-mystere-du-k-1.png"><img src="assets/planches/origines/08-le-mystere-du-k-1.png" width="48%" alt="Le mystère du K, planche 1"></a>
+<a href="assets/planches/origines/09-le-mystere-du-k-2.png"><img src="assets/planches/origines/09-le-mystere-du-k-2.png" width="48%" alt="Le mystère du K, planche 2"></a>
+
+### Le Cloud
+
+<a href="assets/planches/origines/10-le-cloud-1.png"><img src="assets/planches/origines/10-le-cloud-1.png" width="48%" alt="Le Cloud, planche 1"></a>
+<a href="assets/planches/origines/11-le-cloud-2.png"><img src="assets/planches/origines/11-le-cloud-2.png" width="48%" alt="Le Cloud, planche 2"></a>
+
+### L'Épi Originel
+
+<a href="assets/planches/origines/12-epi-originel-1-le-porte-bonheur.png"><img src="assets/planches/origines/12-epi-originel-1-le-porte-bonheur.png" width="48%" alt="L'Épi Originel, planche 1"></a>
+<a href="assets/planches/origines/13-epi-originel-2-la-riposte-lactee.png"><img src="assets/planches/origines/13-epi-originel-2-la-riposte-lactee.png" width="48%" alt="L'Épi Originel, planche 2"></a>
+
 Les aventures d’Iron Maïs et Mi-K, envoyés spéciaux de **321-actu**. Cliquez sur une planche pour l’ouvrir en grand.
 
 ### Épisode 1 — La grande évasion du gravier au Vermont
