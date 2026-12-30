@@ -2,9 +2,14 @@
 
 Série originale de bande dessinée satirique française. Ce dépôt archive les planches, les illustrations de référence, les états intermédiaires et les calques éditables.
 
+## Personnages
+
+<a href="assets/personnages/Mi-K%2C%20le%20Rouleur%20Compulsif.png"><img src="assets/personnages/Mi-K%2C%20le%20Rouleur%20Compulsif.png" width="48%" alt="Mi-K, le Rouleur Compulsif"></a>
+<a href="assets/personnages/Galerie%20des%20acolytes%20d%E2%80%99Iron%20Ma%C3%AFs.png"><img src="assets/personnages/Galerie%20des%20acolytes%20d%E2%80%99Iron%20Ma%C3%AFs.png" width="48%" alt="Galerie des acolytes d’Iron Maïs"></a>
+
 ## Samples
 
-Les premières aventures d''Iron Maïs et Mi-K. Cliquez sur une planche pour l''ouvrir en grand.
+Les premières aventures d’Iron Maïs et Mi-K. Cliquez sur une planche pour l’ouvrir en grand.
 
 ### Mi-K, le centre de gravité et la rencontre légendaire
 
