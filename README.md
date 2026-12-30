@@ -5,7 +5,13 @@ Série originale de bande dessinée satirique française. Ce dépôt archive les
 ## Personnages
 
 <a href="assets/personnages/Mi-K%2C%20le%20Rouleur%20Compulsif.png"><img src="assets/personnages/Mi-K%2C%20le%20Rouleur%20Compulsif.png" width="48%" alt="Mi-K, le Rouleur Compulsif"></a>
-<a href="assets/personnages/Galerie%20des%20acolytes%20d%E2%80%99Iron%20Ma%C3%AFs.png"><img src="assets/personnages/Galerie%20des%20acolytes%20d%E2%80%99Iron%20Ma%C3%AFs.png" width="48%" alt="Galerie des acolytes d’Iron Maïs"></a>
+
+### Pouvoirs d’Iron Maïs
+
+<a href="assets/pouvoirs/Iron%20Ma%C3%AFs%20-%20Pluie%20de%20passoires.png"><img src="assets/pouvoirs/Iron%20Ma%C3%AFs%20-%20Pluie%20de%20passoires.png" width="24%" alt="Iron Maïs, pouvoir n°1"></a>
+<a href="assets/pouvoirs/Pouvoir%20n%C2%B02%20-%20magie%20des%20ma%C3%AFs%20s%C3%A9duisante.png"><img src="assets/pouvoirs/Pouvoir%20n%C2%B02%20-%20magie%20des%20ma%C3%AFs%20s%C3%A9duisante.png" width="24%" alt="Iron Maïs, pouvoir n°2"></a>
+<a href="assets/pouvoirs/Iron%20Ma%C3%AFs%20-%20Lactopoubelle%2C%20pouvoir%20n%C2%B03.png"><img src="assets/pouvoirs/Iron%20Ma%C3%AFs%20-%20Lactopoubelle%2C%20pouvoir%20n%C2%B03.png" width="24%" alt="Iron Maïs, pouvoir n°3"></a>
+<a href="assets/pouvoirs/Pouvoir%20Porcherisation%20Totale%20d%E2%80%99Iron%20Ma%C3%AFs.png"><img src="assets/pouvoirs/Pouvoir%20Porcherisation%20Totale%20d%E2%80%99Iron%20Ma%C3%AFs.png" width="24%" alt="Iron Maïs, pouvoir n°4"></a>
 
 ## Samples
 
