@@ -2,6 +2,30 @@
 
 Série originale de bande dessinée satirique française. Ce dépôt archive les planches, les illustrations de référence, les états intermédiaires et les calques éditables.
 
+## Samples
+
+Les aventures d’Iron Maïs et Mi-K, envoyés spéciaux de **321-actu**. Cliquez sur une planche pour l’ouvrir en grand.
+
+### Épisode 1 — La grande évasion du gravier au Vermont
+
+<a href="assets/planches/321-actu/321-actu-E01-01.png"><img src="assets/planches/321-actu/321-actu-E01-01.png" width="32%" alt="Épisode 1, planche 1"></a>
+<a href="assets/planches/321-actu/321-actu-E01-02.png"><img src="assets/planches/321-actu/321-actu-E01-02.png" width="32%" alt="Épisode 1, planche 2"></a>
+<a href="assets/planches/321-actu/321-actu-E01-03.png"><img src="assets/planches/321-actu/321-actu-E01-03.png" width="32%" alt="Épisode 1, planche 3"></a>
+
+### Épisode 2 — Le dernier fabricant de marteaux à bomber le verre
+
+<a href="assets/planches/321-actu/321-actu-E02-01.png"><img src="assets/planches/321-actu/321-actu-E02-01.png" width="24%" alt="Épisode 2, planche 1"></a>
+<a href="assets/planches/321-actu/321-actu-E02-02.png"><img src="assets/planches/321-actu/321-actu-E02-02.png" width="24%" alt="Épisode 2, planche 2"></a>
+<a href="assets/planches/321-actu/321-actu-E02-03.png"><img src="assets/planches/321-actu/321-actu-E02-03.png" width="24%" alt="Épisode 2, planche 3"></a>
+<a href="assets/planches/321-actu/321-actu-E02-04.png"><img src="assets/planches/321-actu/321-actu-E02-04.png" width="24%" alt="Épisode 2, planche 4"></a>
+
+### Épisode 3 — Le pinard électronique
+
+<a href="assets/planches/321-actu/321-actu-E03-01-v2.png"><img src="assets/planches/321-actu/321-actu-E03-01-v2.png" width="24%" alt="Épisode 3, planche 1"></a>
+<a href="assets/planches/321-actu/321-actu-E03-02-v3.png"><img src="assets/planches/321-actu/321-actu-E03-02-v3.png" width="24%" alt="Épisode 3, planche 2"></a>
+<a href="assets/planches/321-actu/321-actu-E03-03-v2.png"><img src="assets/planches/321-actu/321-actu-E03-03-v2.png" width="24%" alt="Épisode 3, planche 3"></a>
+<a href="assets/planches/321-actu/321-actu-E03-04-v2.png"><img src="assets/planches/321-actu/321-actu-E03-04-v2.png" width="24%" alt="Épisode 3, planche 4"></a>
+
 ## Arborescence
 
 | Répertoire | Contenu |
